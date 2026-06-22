@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+    <link rel="stylesheet" href="../bootstrap/bootstrap.min.css" />
+    <link rel="stylesheet" href="../fontAwesome/all.min.css" />
+    <link rel="stylesheet" href="./style/login.css" />
+  </head>
+  <body class="bg-dark">
+    <section class="container">
+      <form id="loginForm" class="my-5 w-50 mx-auto shadow-lg rounded-4 p-5">
+        <a
+          href="../login/login.html"
+          class="text-center text-info mb-3 h1 d-inline-block text-decoration-none"
+          >Smart Login System</a
+        >
+        <div class="form-floating mb-3">
+          <input
+            type="email"
+            class="form-control"
+            id="loginEmail"
+            placeholder="Enter Your Email"
+          />
+          <label for="loginEmail">Email</label>
+        </div>
+        <div class="form-floating mb-3">
+          <input
+            type="password"
+            class="form-control"
+            id="loginPassword"
+            placeholder="Password123@"
+          />
+          <label for="loginPassword">Password</label>
+        </div>
+        <div class="alert alert-danger d-none" id="loginAlert">
+          invalid email or password
+        </div>
+        <button
+          type="submit"
+          id="submitButton"
+          class="btn btn-outline-info w-100"
+        >
+          Login
+        </button>
+        <p class="text-white mt-3">
+          Dont have an account ?
+          <a class="text-white text-decoration-none" href="../index.html"
+            >Sign Up</a
+          >
+        </p>
+      </form>
+    </section>
+    <script src="../bootstrap/bootstrap.bundle.min.js"></script>
+    <script src="./js/login.js"></script>
+  </body>
+</html>

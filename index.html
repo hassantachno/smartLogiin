@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart Login</title>
+    <link rel="stylesheet" href="/bootstrap/bootstrap.min.css" />
+    <link rel="stylesheet" href="/fontAwesome/all.min.css" />
+    <link rel="stylesheet" href="/signup/style/signup.css" />
+  </head>
+  <body class="bg-dark">
+    <section class=" container my-5">
+      <form id="register" class="w-50 mx-auto shadow-lg rounded-4 p-5">
+        <a href="/signup/index.html" class="h1 text-decoration-none text-center text-info mb-4 d-inline-block">Smart Login System</a>
+        <div class="form-floating mb-3">
+          <input
+            type="text"
+            class="form-control"
+            id="signName"
+            placeholder="Enter Your Name"
+          />
+          <label for="signName">Name</label>
+        </div>
+        <div class="form-floating mb-3">
+          <input
+            type="email"
+            class="form-control"
+            id="signEmail"
+            placeholder="Enter Your Email"
+          />
+          <label for="signEmail">Email</label>
+        </div>
+        <div class="form-floating mb-3">
+          <input
+            type="password"
+            class="form-control"
+            id="signPassword"
+            placeholder="Password123@"
+          />
+          <label for="signPassword">Password</label>
+        </div>
+        <div class="alert alert-danger d-none" id="alertName">
+          at least two characters name
+        </div>
+        <div class="alert alert-danger d-none" id="alertEmail">
+          please enter a valid email
+        </div>
+        <div class="alert alert-danger d-none" id="PasswordAlert">
+          -at least 8 characters <br />
+          -one upperCase <br />
+          - one special characters
+        </div>
+        <div class="alert alert-danger d-none" id="existAlert">
+          email is alerdy exist
+        </div>
+        <div class="alert alert-success d-none" id="successAlert">success</div>
+        <button type="submit" id="submitButton" class="btn btn-outline-info w-100">
+          Sign Up
+        </button>
+        <p class="text-white mt-3">
+          Already have an account ?
+          <a class="text-white text-decoration-none" href="/login/login.html"
+            >Login</a
+          >
+        </p>
+      </form>
+    </section>
+     <script src="/bootstrap/bootstrap.bundle.min.js"></script>
+    <script src="/signup/js/signUp.js"></script>
+  </body>
+</html>
